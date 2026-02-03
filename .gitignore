@@ -1,0 +1,5 @@
+# Local artifacts
+/BaseSystem.img
+/MyDisk.qcow2
+/tools/FetchMacOS/BaseSystem/
+*.swp
